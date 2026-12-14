@@ -121,7 +121,7 @@ I'm a passionate software engineer and a love for solving real-world problems th
       <img src="https://streak-stats.demolab.com/?user=HabtamuTesafaye&theme=tokyonight" alt="GitHub Streak" />
     </td>
     <td>
-      <img src="https://github-readme-stats-nine-tau-31.vercel.app/api?username=HabtamuTesafaye&theme=tokyonight&hide_border=false&include_all_commits=true&show_icons=true" alt="Stats" />
+      <img src="https://github-readme-stats-ten-self-42.vercel.app/api?username=HabtamuTesafaye&theme=tokyonight&hide_border=false&include_all_commits=true&show_icons=true" alt="Stats" />
     </td>
   </tr>
 </table>
@@ -131,16 +131,16 @@ I'm a passionate software engineer and a love for solving real-world problems th
 </p>
 
 <p align="left">
-  <img src="https://github-readme-activity-graph-mu-two.vercel.app/graph?username=HabtamuTesafaye&theme=tokyo-night&hide_border=true" alt="Activity Graph" width="100%" />
+  <img src="https://github-readme-activity-graph-fawn-eight.vercel.app/graph?username=HabtamuTesafaye&theme=tokyo-night&hide_border=true" alt="Activity Graph" width="100%" />
 </p>
 
 <table>
   <tr>
     <td>
-      <img src="https://github-readme-stats-nine-tau-31.vercel.app/api/top-langs/?username=HabtamuTesafaye&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact&langs_count=8" alt="Top Languages" />
+      <img src="https://github-readme-stats-ten-self-42.vercel.app/api/top-langs/?username=HabtamuTesafaye&theme=tokyonight&hide_border=false&count_private=true&layout=compact&langs_count=8" alt="Top Languages" />
     </td>
     <td>
-      <img src="https://github-profile-trophy-ruby-three.vercel.app/?username=HabtamuTesafaye&theme=tokyonight&no-frame=true&row=2&column=4" alt="GitHub Trophies" />
+      <img src="https://github-profile-trophy-three-lilac.vercel.app/?username=HabtamuTesafaye&theme=tokyonight&no-frame=true&row=2&column=4" alt="GitHub Trophies" />
     </td>
   </tr>
 </table>
