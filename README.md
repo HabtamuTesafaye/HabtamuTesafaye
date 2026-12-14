@@ -106,6 +106,10 @@ I'm a passionate software engineer and a love for solving real-world problems th
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/leetcode/leetcode-original.svg" alt="LeetCode" width="40" height="40" />
   </a>
 
+  <a href="https://gitlab.com/habtamutesfaye" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gitlab/gitlab-original.svg" alt="GitLab" width="40" height="40" />
+  </a>
+
   <a href="https://twitter.com/HabtamuTes" target="_blank">
     <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="Twitter" width="40" height="40" />
   </a>
